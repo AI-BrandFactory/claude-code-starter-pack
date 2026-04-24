@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "linear": {
+      "type": "http",
+      "url": "https://mcp.linear.app/mcp"
+    }
+  },
+  "_setup": [
+    "1. Add this MCP server: claude mcp add --transport http linear https://mcp.linear.app/mcp",
+    "2. Run /mcp in Claude Code to trigger OAuth flow (opens browser)",
+    "3. Authorize Claude to read your Linear workspace",
+    "4. Use cases: query issues, update status, create issues, summarize cycles"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "postgres": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-postgres"],
+      "env": {
+        "DATABASE_URL": "${DATABASE_URL}"
+      }
+    }
+  },
+  "_setup": [
+    "1. Export your read-only database URL: export DATABASE_URL=postgres://readonly_user:pass@host/db",
+    "2. Add this MCP server: claude mcp add --transport stdio postgres --env DATABASE_URL=$DATABASE_URL -- npx -y @modelcontextprotocol/server-postgres",
+    "3. Use a READ-ONLY database user; never give Claude write access unless you want data modifications",
+    "4. Verify: /mcp in Claude Code, tools like query_database should appear"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${GITHUB_PAT}"
+      }
+    }
+  },
+  "_setup": [
+    "1. Create a GitHub personal access token at https://github.com/settings/tokens",
+    "2. Select scopes: repo, read:org, read:user",
+    "3. Export the token: export GITHUB_PAT=ghp_...",
+    "4. Add this MCP server: claude mcp add --transport http github https://api.githubcopilot.com/mcp/ --header 'Authorization: Bearer $GITHUB_PAT'",
+    "5. Verify: /mcp in Claude Code, should list github tools"
+  ]
+}

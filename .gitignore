@@ -1,0 +1,23 @@
+node_modules/
+__pycache__/
+*.pyc
+*.egg-info/
+
+.env
+.env.local
+*.local
+
+venv/
+env/
+.venv/
+
+.DS_Store
+Thumbs.db
+
+*.log
+
+.vscode/
+.idea/
+
+# Claude Code local overrides
+.claude/settings.local.json
